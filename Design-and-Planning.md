@@ -391,7 +391,8 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 </tbody>
 </table>
 
-## Endpoint
+## Endpoint   
+Go to https://github.com/dooly9931/swpp2021-team10/wiki/Backend-API-Endpoints
 
 ## Testing plan   
 ### Unit testing   
